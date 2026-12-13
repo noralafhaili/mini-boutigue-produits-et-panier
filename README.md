@@ -1,1 +1,1 @@
-# mini-boutigue-produits-et-panier
+# mini-boutique-produits-et-panier
